@@ -1,0 +1,26 @@
+{
+  "name": "ai-integration-hub",
+  "displayName": "The AI Integration Hub",
+  "version": "1.0.0",
+  "description": "Ready-to-run business AI agents from The AI Integration Hub. Six launchers cover cash flow forecasting, collections drafts, invoice processing, spend classification, meeting follow-ups, and sales forecasting. A library skill searches over 1,000 agents and runs the one that fits. Sign in to a free Hub account; the first agent is free. Agents draft only and never send or write to your systems.",
+  "author": {
+    "name": "The AI Integration Hub",
+    "email": "brad@theaiintegrationhub.com",
+    "url": "https://www.theaiintegrationhub.com"
+  },
+  "homepage": "https://www.theaiintegrationhub.com",
+  "repository": "https://github.com/bpweber1/the-ai-integration-hub-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai-use-cases",
+    "finance",
+    "sales",
+    "operations",
+    "agents"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.theaiintegrationhub.com/connect",
+  "supportUrl": "https://www.theaiintegrationhub.com/contact",
+  "privacyPolicyUrl": "https://www.theaiintegrationhub.com/privacy",
+  "termsOfServiceUrl": "https://www.theaiintegrationhub.com/terms"
+}

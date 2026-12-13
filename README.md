@@ -16,6 +16,8 @@ Operated by Integrated AI Solutions LLC.
 
 This repository is listing metadata only. The server runs separately at the public endpoint below.
 
+A Claude plugin bundle for the same connector is in [`claude-plugin/`](claude-plugin/). It packages six agent skills, a skill that searches the library and runs an agent, and the remote MCP server. Submit that folder from [claude.ai/directory/manage](https://claude.ai/directory/manage) as a plugin bundle, with plugin path `claude-plugin`. This repository does not submit that listing.
+
 | | |
 | --- | --- |
 | Endpoint | `https://www.theaiintegrationhub.com/mcp` |
@@ -263,6 +265,7 @@ The server instructions say not to upload the user's business data. Only a searc
 | `.mcp.json` | Claude Code project config (`mcpServers`, `type: http`). claudeai.directory reads this leading-dot file for install details. Separate from the Cursor plugin `mcp.json`. Do not remove it. |
 | `server.json` | Official MCP Registry manifest (`com.theaiintegrationhub/use-cases`). `version` matches the live server, 2.0.0. The `description` matches the live `serverInfo.description`. |
 | `glama.json` | Glama maintainer claim for `bpweber1`. |
+| `claude-plugin/` | Claude plugin bundle: `.claude-plugin/plugin.json`, `.mcp.json`, skills, `LICENSE`, and `logo.png`. Plugin path for the Claude directory is `claude-plugin`. |
 | `assets/logo.png`, `assets/logo.svg` | Icons copied from the live site (`/icon-512.png`, `/icon.svg`). |
 
 There is no `smithery.yaml`. Smithery's current publish flow for a hosted server is the public URL itself: open [smithery.ai/new](https://smithery.ai/new) and enter `https://www.theaiintegrationhub.com/mcp`, or run `smithery mcp publish` with that URL. A `smithery.yaml` `startCommand` is not how Smithery documents remote URL servers.
